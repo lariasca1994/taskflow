@@ -1,0 +1,13 @@
+# Solo se sube lo que necesita la web.
+docs/
+files/
+tests/
+oci-deploy/
+*.json
+!vercel.json
+*.txt
+!requirements.txt
+!backend/requirements.txt
+*.ps1
+**/__pycache__/
+backend/.venv*/

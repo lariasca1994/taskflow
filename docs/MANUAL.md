@@ -10,7 +10,7 @@
 | **Documento** | Manual de usuario |
 | **Versión** | 2.0 · noviembre de 2026 |
 | **Dirigido a** | Personas y equipos que organizan su trabajo, y analistas que convierten archivos de datos en informes |
-| **Dirección** | [Gestor de tareas](https://taskflow-812302804238.us-east4.run.app/) |
+| **Dirección** | [Gestor de tareas](https://gestor-de-tareas-lfa.vercel.app/) |
 | **Autor** | Luis F. A. |
 
 ## Contenido
