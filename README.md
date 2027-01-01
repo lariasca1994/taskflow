@@ -1,7 +1,7 @@
 # Gestor de tareas (TaskFlow)
 
 <p>
-  <a href="https://taskflow-812302804238.us-east4.run.app/"><img src="docs/demo-badge.svg" alt="Abrir la demo en vivo" height="32"></a>
+  <a href="https://gestor-de-tareas-lfa.vercel.app/"><img src="docs/demo-badge.svg" alt="Abrir la demo en vivo" height="32"></a>
   <a href="https://frontend-nine-topaz-99.vercel.app"><img src="https://portafolio-status.onrender.com/api/status/taskflow/badge.svg" alt="Estado en vivo del proyecto" height="32"></a>
   <a href="https://d4i3vsgw7xwmh.cloudfront.net"><img src="https://portafolio-status.onrender.com/api/status/taskflow/qa-badge.svg" alt="Fecha y resultado de la última prueba E2E" height="32"></a>
 </p>
@@ -36,7 +36,7 @@ Python: FastAPI en el servidor, Jinja2 con HTMX en la interfaz y pandas para el 
 - **Extra:** subes un CSV, Excel o JSON (o generas un lote de ventas simulado) y la app lo
   convierte en un **informe gerencial**: indicadores con variación, gráficos explicados, medidas
   DAX, tabla dinámica y la trazabilidad del origen de los datos.
-- **Cómo probarlo:** entra a la [demo](https://taskflow-812302804238.us-east4.run.app/), crea una
+- **Cómo probarlo:** entra a la [demo](https://gestor-de-tareas-lfa.vercel.app/), crea una
   cuenta y agrega un par de tareas.
 
 ## 2. Funcionalidades
